@@ -60,3 +60,4 @@ Onboarding (Phase 7) will create real accounts with synthetic
 Tokens extracted from `Brand Assets/OnePoint Design System.html` are wired
 into `src/app/globals.css` (primary green `#7DC242`, status colors, Barlow
 font). Flag anything that doesn't match your source design system.
+# Task-Manager
